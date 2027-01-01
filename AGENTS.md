@@ -1,6 +1,6 @@
 # Personal webpage portfolio
 
-Personal academic/portfolio site for Sebastian Schenk (theoretical physicist), deployed as a GitHub Pages static site at schenkse.github.io.
+Personal academic/portfolio site for Sebastian Schenk (theoretical physicist), deployed as a GitHub Pages static site at sbiekttr.github.io.
 
 ## Tech stack
 * Pure HTML/CSS/JS

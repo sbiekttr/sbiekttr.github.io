@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://schenkse.github.io/sitemap.xml
+Sitemap: https://sbiekttr.github.io/sitemap.xml
