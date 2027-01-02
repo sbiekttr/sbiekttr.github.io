@@ -1,8 +1,9 @@
 name: CI
 
-on:
-  push:
-  pull_request:
+on: pull_request
+
+permissions:
+  contents: read
 
 jobs:
   validate:
@@ -12,11 +13,10 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 24
-      - name: Check JavaScript syntax
+      - name: Check browser JavaScript syntax
         run: |
           node --check src/js/main.js
           node --check src/js/theme.js
-          node --check .github/scripts/build.mjs
       - name: Validate data files and link integrity
         run: node .github/scripts/validate.mjs
       - name: Build site
